@@ -1,6 +1,6 @@
 # Stress Testing Face Detection Methods
 
-> BSc Computer Science final-year project (MOD002691), Anglia Ruskin University · Alex Williams
+> BSc Computer Science Final-year Project (MOD002691), Anglia Ruskin University · Alex Williams
 
 How well do common face detectors hold up when images get worse, and do they fail evenly across skin tones?
 
